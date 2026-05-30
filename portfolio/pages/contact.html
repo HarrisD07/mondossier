@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Harris Kossoko</title>
+  <meta name="description" content="Contactez Harris Kossoko pour un stage, une alternance ou un projet web. Développeur web disponible.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/animations.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body data-base="../">
+<div id="site-nav"></div>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb" data-reveal><a href="../index.html">Accueil</a> / <span>Contact</span></div>
+    <h1 data-reveal>Discutons de votre <span class="gradient-text">projet</span></h1>
+    <p style="color:var(--text-muted);max-width:640px;margin:1rem auto 0" data-reveal data-reveal-delay="1">
+      Disponible pour un stage, une alternance ou une collaboration.
+      N'hésitez pas à me contacter, je vous répondrai dans les meilleurs délais.
+    </p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:2rem">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Infos contact -->
+      <div class="contact-info" data-reveal>
+        <div class="item">
+          <div class="ico"><i class="fa-solid fa-envelope"></i></div>
+          <div>
+            <div class="lbl">Email</div>
+            <a class="val" href="mailto:harriskossoko@gmail.com">harriskossoko@gmail.com</a>
+          </div>
+        </div>
+        <div class="item">
+          <div class="ico"><i class="fa-solid fa-phone"></i></div>
+          <div>
+            <div class="lbl">Téléphone</div>
+            <a class="val" href="tel:+33776243240">07 76 24 32 40</a>
+          </div>
+        </div>
+        <div class="item">
+          <div class="ico"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <div class="lbl">Localisation</div>
+            <div class="val">43 Rue des sables d'or, 72100 Le Mans</div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="ico"><i class="fa-solid fa-car"></i></div>
+          <div>
+            <div class="lbl">Mobilité</div>
+            <div class="val">Permis B · Véhiculé</div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="ico"><i class="fa-solid fa-clock"></i></div>
+          <div>
+            <div class="lbl">Disponibilité</div>
+            <div class="val">Disponible pour stage / alternance</div>
+          </div>
+        </div>
+
+        <a href="../assets/docs/cv-harris-kossoko.pdf" download class="btn btn-primary" style="align-self:flex-start;margin-top:0.5rem">
+          <i class="fa-solid fa-download"></i> Télécharger mon CV
+        </a>
+
+        <!-- Réseaux sociaux -->
+        <div style="margin-top:0.5rem">
+          <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:0.8rem;text-transform:uppercase;letter-spacing:0.1em">Retrouvez-moi sur</p>
+          <div class="socials">
+            <a href="mailto:harriskossoko@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com/in/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulaire -->
+      <form class="contact-form" data-reveal data-reveal-delay="1">
+        <h3 style="margin-bottom:0.5rem">Envoyez-moi un message</h3>
+        <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:0.5rem">
+          Ce formulaire est à des fins de démonstration. Pour me contacter directement, écrivez-moi à
+          <a href="mailto:harriskossoko@gmail.com" style="color:var(--accent)">harriskossoko@gmail.com</a>.
+        </p>
+        <div>
+          <label for="name">Nom complet *</label>
+          <input id="name" type="text" required placeholder="Votre nom et prénom">
+        </div>
+        <div>
+          <label for="email">Email *</label>
+          <input id="email" type="email" required placeholder="vous@exemple.com">
+        </div>
+        <div>
+          <label for="company">Organisation (optionnel)</label>
+          <input id="company" type="text" placeholder="Nom de votre entreprise ou école">
+        </div>
+        <div>
+          <label for="subject">Sujet *</label>
+          <input id="subject" type="text" required placeholder="Proposition de stage, alternance, projet…">
+        </div>
+        <div>
+          <label for="msg">Message *</label>
+          <textarea id="msg" required placeholder="Décrivez votre projet, votre besoin ou votre opportunité…"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="align-self:flex-start">
+          <i class="fa-regular fa-paper-plane"></i> Envoyer le message
+        </button>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="../assets/js/partials.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

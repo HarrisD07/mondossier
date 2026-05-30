@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stages — CS SNO 2025-2026 | Harris Kossoko</title>
+  <meta name="description" content="Stages CS SNO 2025-2026 : Comité Valentin Haüy (Le Mans) — support numérique et développement AVH Connect.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/animations.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+  <style>
+    /* ───────────────────────────────────────────────
+       HERO PAGE
+    ─────────────────────────────────────────────── */
+    .stages-page-hero {
+      padding: 10rem 0 4rem;
+      text-align: center;
+    }
+
+    /* ───────────────────────────────────────────────
+       SECTION EXPÉRIENCES AVEC BACKGROUND PHOTO
+       📁 CHEMIN PHOTO COMITÉ :
+          assets/images/stages/comite-avh.jpg  (ou .png)
+          → Déposez votre photo à cet emplacement.
+    ─────────────────────────────────────────────── */
+    .stages-bg-section {
+      position: relative;
+      overflow: hidden;
+    }
+    .stages-bg-section::before {
+      content: '';
+      position: absolute; inset: 0; z-index: 0;
+      background-image: url('../assets/images/stages/comite-avh.jpg');
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    }
+    .stages-bg-section::after {
+      content: '';
+      position: absolute; inset: 0; z-index: 1;
+      background: linear-gradient(
+        160deg,
+        rgba(10, 28, 16, 0.88) 0%,
+        rgba(15, 45, 25, 0.82) 50%,
+        rgba(4, 80, 35, 0.75) 100%
+      );
+    }
+    .stages-bg-section .container {
+      position: relative; z-index: 2;
+    }
+
+    /* Titres blancs dans la section fond sombre */
+    .stages-bg-section .section-title-white {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    .stages-bg-section .section-title-white .eyebrow {
+      background: rgba(255,255,255,0.12);
+      border-color: rgba(255,255,255,0.25);
+      color: rgba(255,255,255,0.9);
+    }
+    .stages-bg-section .section-title-white h2 {
+      color: #ffffff;
+      margin-top: 0.6rem;
+    }
+    .stages-bg-section .section-title-white p {
+      color: rgba(255,255,255,0.7);
+      margin-top: 0.6rem;
+    }
+
+    /* Cards sur fond sombre */
+    .stage-card-dark {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      transition: var(--transition);
+      backdrop-filter: blur(12px);
+    }
+    .stage-card-dark:hover {
+      background: rgba(255,255,255,0.1);
+      border-color: rgba(22,163,74,0.5);
+      transform: translateY(-4px);
+    }
+    .stage-card-dark .stage-header {
+      display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1.2rem;
+    }
+    .stage-card-dark .stage-icon {
+      width: 52px; height: 52px; border-radius: 14px;
+      background: rgba(22,163,74,0.2); border: 1px solid rgba(22,163,74,0.4);
+      display: grid; place-items: center; font-size: 1.3rem; color: #4ade80; flex-shrink: 0;
+    }
+    .stage-card-dark h3 { color: #ffffff; font-size: 1.1rem; margin-bottom: 0.2rem; }
+    .stage-card-dark .stage-meta { color: rgba(255,255,255,0.55); font-size: 0.85rem; }
+    .stage-card-dark .stage-date {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      color: #4ade80; font-size: 0.82rem; font-weight: 600;
+      margin-bottom: 0.8rem;
+    }
+    .stage-card-dark p { color: rgba(255,255,255,0.72); font-size: 0.92rem; line-height: 1.65; }
+    .stage-card-dark ul {
+      list-style: none; padding: 0; margin: 0.8rem 0;
+    }
+    .stage-card-dark ul li {
+      color: rgba(255,255,255,0.68); font-size: 0.9rem;
+      padding: 0.3rem 0 0.3rem 1.4rem; position: relative;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+    }
+    .stage-card-dark ul li:last-child { border-bottom: none; }
+    .stage-card-dark ul li::before { content: '▹'; position: absolute; left: 0; color: #4ade80; }
+    .stage-card-dark .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 1rem; }
+    .stage-card-dark .tags span {
+      font-size: 0.75rem; padding: 4px 10px; border-radius: 999px;
+      background: rgba(22,163,74,0.15); color: rgba(255,255,255,0.75);
+      border: 1px solid rgba(22,163,74,0.3);
+    }
+
+    /* Boutons documents par stage */
+    .stage-docs {
+      display: flex; gap: 0.7rem; margin-top: 1.3rem; flex-wrap: wrap;
+    }
+    .stage-doc-btn {
+      display: inline-flex; align-items: center; gap: 0.45rem;
+      padding: 0.6rem 1rem; border-radius: 10px;
+      font-size: 0.84rem; font-weight: 500; cursor: pointer;
+      transition: var(--transition); text-decoration: none;
+    }
+    .stage-doc-btn.rapport {
+      background: rgba(22,163,74,0.18);
+      border: 1px solid rgba(22,163,74,0.4);
+      color: #a7f3d0;
+    }
+    .stage-doc-btn.rapport:hover {
+      background: rgba(22,163,74,0.32);
+      border-color: rgba(22,163,74,0.7);
+      color: #ffffff;
+    }
+    .stage-doc-btn.attestation {
+      background: rgba(245,158,11,0.14);
+      border: 1px solid rgba(245,158,11,0.35);
+      color: #fcd34d;
+    }
+    .stage-doc-btn.attestation:hover {
+      background: rgba(245,158,11,0.28);
+      border-color: rgba(245,158,11,0.6);
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body data-base="../">
+<div id="site-nav"></div>
+
+<!-- PAGE HERO (fond blanc classique) -->
+<section class="stages-page-hero">
+  <div class="container">
+    <div class="breadcrumb" data-reveal><a href="../index.html">Accueil</a> / <a href="formation.html">CS SNO</a> / <span>Stages</span></div>
+    <span class="eyebrow" data-reveal>CS SNO — 2025 / 2026</span>
+    <h1 data-reveal style="margin-top:0.6rem">Expériences <span class="gradient-text">professionnelles</span></h1>
+    <p style="color:var(--text-muted);max-width:620px;margin:1rem auto 0" data-reveal data-reveal-delay="1">
+      Deux stages réalisés au Comité Valentin Haüy (Sarthe) dans le cadre de la formation CS SNO 2025-2026 :
+      support numérique aux usagers, puis développement d'une plateforme web associative.
+    </p>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════
+     SECTION STAGES AVEC BACKGROUND PHOTO COMITÉ
+     📁 Photo attendue : assets/images/stages/comite-avh.jpg
+     ══════════════════════════════════════════════════════════════ -->
+<section class="stages-bg-section section">
+  <div class="container">
+
+    <div class="section-title-white" data-reveal>
+      <span class="eyebrow">Expériences professionnelles</span>
+      <h2>Stages réalisés en <span class="gradient-text">2025 – 2026</span></h2>
+      <p>Deux immersions au sein du Comité Valentin Haüy, association d'aide aux personnes déficientes visuelles.</p>
+    </div>
+
+    <div class="grid-2">
+
+      <!-- ── STAGE 1 : Support & accompagnement ── -->
+      <div class="stage-card-dark" data-reveal>
+        <div class="stage-header">
+          <div class="stage-icon"><i class="fa-solid fa-headset"></i></div>
+          <div>
+            <h3>Stagiaire informatique<br>Support &amp; accompagnement numérique</h3>
+            <div class="stage-meta">Comité Valentin Haüy · Sarthe (Le Mans)</div>
+          </div>
+        </div>
+        <div class="stage-date"><i class="fa-regular fa-calendar"></i> 10 novembre – 19 décembre 2025 · 6 semaines</div>
+        <p>
+          Première immersion professionnelle au sein du comité : appui technique aux équipes
+          et accompagnement personnalisé des usagers déficients visuels dans leur usage du numérique au quotidien.
+        </p>
+        <ul>
+          <li>Maintenance préventive et curative du matériel informatique</li>
+          <li>Accompagnement personnalisé des usagers dans les outils numériques</li>
+          <li>Formation des usagers sur les logiciels de base (Pack Office, navigation web)</li>
+          <li>Animation des réseaux sociaux et communication interne de l'association</li>
+        </ul>
+        <div class="tags">
+          <span>Support IT</span><span>Accessibilité</span><span>Formation</span><span>Communication</span>
+        </div>
+
+        <!--
+          📁 RAPPORT    → assets/docs/stages/rapports/rapport-avh-support.pdf
+          📁 ATTESTATION → assets/docs/stages/attestations/attestation-avh-support.pdf
+        -->
+        <div class="stage-docs">
+          <a href="#"
+             data-pdf="../assets/docs/stages/rapports/rapport-avh-support.pdf"
+             data-title="Rapport de stage — Support AVH"
+             class="stage-doc-btn rapport">
+            <i class="fa-regular fa-file-pdf"></i> Voir le rapport
+          </a>
+          <a href="../assets/docs/stages/attestations/attestation-avh-support.pdf"
+             target="_blank"
+             class="stage-doc-btn attestation">
+            <i class="fa-solid fa-certificate"></i> Voir l'attestation
+          </a>
+        </div>
+      </div>
+
+      <!-- ── STAGE 2 : AVH Connect ── -->
+      <div class="stage-card-dark" data-reveal data-reveal-delay="1">
+        <div class="stage-header">
+          <div class="stage-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <div>
+            <h3>Stagiaire informatique<br>Développement — AVH Connect</h3>
+            <div class="stage-meta">Comité Valentin Haüy · Sarthe (Le Mans)</div>
+          </div>
+        </div>
+        <div class="stage-date"><i class="fa-regular fa-calendar"></i> 02 mars – 10 avril 2026 · 6 semaines</div>
+        <p>
+          Conception et développement d'<strong style="color:#fff">AVH Connect</strong>,
+          une plateforme web de gestion associative pour le suivi des bénévoles, des usagers
+          et des activités. Projet mené en autonomie, de l'analyse des besoins à la mise en production.
+        </p>
+        <ul>
+          <li>Analyse des besoins et rédaction des spécifications fonctionnelles</li>
+          <li>Développement complet d'une plateforme web en Laravel (architecture MVC)</li>
+          <li>Système CRUD complet — gestion utilisateurs, bénévoles, activités</li>
+          <li>Base de données relationnelle MySQL — conception et intégration</li>
+          <li>Mise en ligne de l'application sur serveur de production</li>
+        </ul>
+        <div class="tags">
+          <span>Laravel</span><span>MySQL</span><span>HTML/CSS</span><span>Git</span><span>Accessibilité</span>
+        </div>
+
+        <!--
+          📁 RAPPORT    → assets/docs/stages/rapports/rapport-avh-connect.pdf
+          📁 ATTESTATION → assets/docs/stages/attestations/attestation-avh-connect.pdf
+        -->
+        <div class="stage-docs">
+          <a href="#"
+             data-pdf="../assets/docs/stages/rapports/rapport-avh-connect.pdf"
+             data-title="Rapport de stage — AVH Connect"
+             class="stage-doc-btn rapport">
+            <i class="fa-regular fa-file-pdf"></i> Voir le rapport
+          </a>
+          <a href="../assets/docs/stages/attestations/attestation-avh-connect.pdf"
+             target="_blank"
+             class="stage-doc-btn attestation">
+            <i class="fa-solid fa-certificate"></i> Voir l'attestation
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- BILAN (fond blanc, hors zone photo) -->
+<section class="section" style="background:var(--bg-soft)">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Bilan</span>
+      <h2>Ce que les stages <span class="gradient-text">m'ont apporté</span></h2>
+    </div>
+    <div class="grid-3">
+      <div class="card" data-reveal>
+        <div class="icon"><i class="fa-solid fa-code"></i></div>
+        <h3>Compétences techniques</h3>
+        <p>Développement Laravel en conditions réelles, gestion de base de données, mise en production et travail autonome sur un projet complet.</p>
+      </div>
+      <div class="card" data-reveal data-reveal-delay="1">
+        <div class="icon"><i class="fa-solid fa-users"></i></div>
+        <h3>Accompagnement &amp; pédagogie</h3>
+        <p>Formation d'usagers déficients visuels, adaptation du discours technique au niveau de chaque personne et sensibilisation à l'accessibilité numérique.</p>
+      </div>
+      <div class="card" data-reveal data-reveal-delay="2">
+        <div class="icon"><i class="fa-solid fa-briefcase"></i></div>
+        <h3>Professionnalisme</h3>
+        <p>Autonomie, rigueur, communication avec l'équipe et les bénévoles, et respect des contraintes d'un environnement associatif professionnel.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="../assets/js/partials.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+ <head>
+ <title>Exercice boucle for</title>
+ </head>
+ <body>
+ <button id="animaux">Animaux</button>
+ <button id="fleurs">Fleurs</button>
+ <ul id="liste">
+ </ul>
+ </body>
+</html>
+
+<div id="arene-combat" style="width: 100%; height: 500px; position: relative; overflow: hidden; background: #0a0a2a; border: 5px solid #1a1a4a; font-family: Arial, sans-serif;">
+    
+    <div style="position: absolute; bottom: 50px; left: 5%; display: flex; gap: 40px; text-align: center;">
+        <div>
+            <div style="color: #00d4ff; font-weight: bold; margin-bottom: 10px;">KADMIEL</div>
+            <div id="kadmiel" style="font-size: 70px; filter: drop-shadow(0 0 10px #00d4ff);">🧙‍♂️</div>
+        </div>
+        <div>
+            <div style="color: #00d4ff; font-weight: bold; margin-bottom: 10px;">MAUREL</div>
+            <div id="maurel" style="font-size: 70px; filter: drop-shadow(0 0 10px #00d4ff);">🧙‍♂️</div>
+        </div>
+        <div>
+            <div style="color: #00d4ff; font-weight: bold; margin-bottom: 10px;">ELIE</div>
+            <div id="elie" style="font-size: 70px; filter: drop-shadow(0 0 10px #00d4ff);">🧙‍♂️</div>
+        </div>
+    </div>
+
+    <div style="position: absolute; bottom: 50px; right: 10%; text-align: center;">
+        <div style="color: #ff0055; font-weight: bold; margin-bottom: 10px;">HARRIS</div>
+        <div id="harris" style="font-size: 90px; transform: scaleX(-1); filter: drop-shadow(0 0 15px #ff0055);">🧙‍♂️</div>
+    </div>
+
+    <div id="sorts-container"></div>
+    
+    <div id="transition-message" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) scale(0); font-size: 40px; font-weight: bold; color: white; text-shadow: 0 0 20px red; text-align: center; z-index: 2000; transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);">
+        EXTENSION DU TERRITOIRE :<br><span style="font-size: 60px; color: #ff0000;">LE TERRAIN D'ENFER !</span>
+    </div>
+</div>
+
+<div id="arene-enfer" style="width: 100%; height: 100vh; position: fixed; top: 0; left: 0; background: radial-gradient(circle, #440000, #000000); display: none; z-index: 3000; overflow: hidden;">
+    <div id="harris-enfer" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) scale(2); font-size: 100px; filter: drop-shadow(0 0 30px gold); z-index: 10;">🧙‍♂️</div>
+    <div id="explosions-finales"></div>
+    <div id="harris-vainqueur" style="position: absolute; bottom: 100px; left: 50%; transform: translateX(-50%) scale(0); font-size: 70px; font-weight: bold; color: gold; text-shadow: 0 0 30px red; width: 100%; text-align: center; transition: 1s;">
+        HARRIS VAINQUEUR !!!
+    </div>
+</div>
+
+<script src="bouclefor.js"></script>
+
+
+

@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculateur de Salaire</title>
+</head>
+<body>
+
+    <h2>Calcul du Salaire Net</h2>
+    
+    <label for="salaire">Salaire Brut :</label>
+    <input type="number" id="salaire" placeholder="Entrez le montant brut">
+    <button id="valide">Calculer</button>
+
+    <div id="cal" style="margin-top: 20px;">
+        <p>Impôts sur le revenu : <span id="impot"></span></p>
+        <p>Cotisation assurance maladie : <span id="maladie"></span></p>
+        <p>Cotisation retraite : <span id="retraite"></span></p>
+        <p>Salaire Net : <span id="net"></span></p>
+    </div>
+
+    <p>Heure : <span id="heure"></span></p>
+
+    <script src="compteur.js"></script>
+</body>
+</html>

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harris Kossoko — Développeur Web | Portfolio</title>
+  <meta name="description" content="Portfolio numérique d'Harris Kossoko, développeur web en formation. Stages, blocs de compétences et projets professionnels.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-base="">
+<div id="site-nav"></div>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="container hero-grid">
+    <div data-reveal>
+      <div class="hero-eyebrow">
+        <span class="dot"></span> Disponible pour un stage / alternance
+      </div>
+      <h1>Bonjour, je suis <span class="gradient-text">Harris Kossoko</span><br>Développeur Web</h1>
+      <p class="lead">
+        Étudiant en certificat de spécialisation Services Numériques aux Organisations. Je conçois des applications web complètes, du modèle de données
+        jusqu'à l'interface, avec un goût marqué pour le code propre et l'expérience utilisateur.
+      </p>
+      <div class="hero-cta">
+        <a href="assets/docs/cv-harris-kossoko.pdf" download class="btn btn-primary">
+          <i class="fa-solid fa-download"></i> Télécharger mon CV
+        </a>
+        <a href="pages/contact.html" class="btn btn-ghost">
+          <i class="fa-regular fa-envelope"></i> Me contacter
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="num" data-count="3" data-suffix="">0</div>
+          <div class="lbl">Stages réalisés</div>
+        </div>
+        <div class="stat">
+          <div class="num" data-count="3" data-suffix="">0</div>
+          <div class="lbl">Blocs de compétences</div>
+        </div>
+        <div class="stat">
+          <div class="num" data-count="10" data-suffix="+">0</div>
+          <div class="lbl">Technologies maîtrisées</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual" data-reveal data-reveal-delay="2">
+      <div class="avatar-card">
+        <img src="assets/images/photo-harris.png" alt="Photo Harris Kossoko" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="avatar-mono" style="display:none">HK</span>
+      </div>
+      <div class="floating-badge b1"><i class="fa-solid fa-code"></i> PHP · Laravel</div>
+      <div class="floating-badge b2"><i class="fa-solid fa-database"></i> MySQL · UML</div>
+    </div>
+  </div>
+</header>
+
+<!-- TECH STRIP -->
+<section class="tech-strip" aria-label="Technologies">
+  <div class="tech-track">
+    <span><i class="fa-brands fa-php"></i> PHP</span>
+    <span><i class="fa-brands fa-laravel"></i> Laravel</span>
+    <span><i class="fa-brands fa-html5"></i> HTML5</span>
+    <span><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+    <span><i class="fa-brands fa-js"></i> JavaScript</span>
+    <span><i class="fa-brands fa-python"></i> Python</span>
+    <span><i class="fa-solid fa-database"></i> MySQL</span>
+    <span><i class="fa-brands fa-git-alt"></i> Git</span>
+    <span><i class="fa-brands fa-github"></i> GitHub</span>
+    <span><i class="fa-solid fa-diagram-project"></i> UML</span>
+    <span><i class="fa-solid fa-server"></i> GLPI</span>
+    <!-- duplicate for seamless loop -->
+    <span><i class="fa-brands fa-php"></i> PHP</span>
+    <span><i class="fa-brands fa-laravel"></i> Laravel</span>
+    <span><i class="fa-brands fa-html5"></i> HTML5</span>
+    <span><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+    <span><i class="fa-brands fa-js"></i> JavaScript</span>
+    <span><i class="fa-brands fa-python"></i> Python</span>
+    <span><i class="fa-solid fa-database"></i> MySQL</span>
+    <span><i class="fa-brands fa-git-alt"></i> Git</span>
+    <span><i class="fa-brands fa-github"></i> GitHub</span>
+    <span><i class="fa-solid fa-diagram-project"></i> UML</span>
+    <span><i class="fa-solid fa-server"></i> GLPI</span>
+  </div>
+</section>
+
+<!-- À PROPOS -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">À propos</span>
+      <h2>Un profil <span class="gradient-text">polyvalent</span> et orienté solutions</h2>
+      <p>Curieux, rigoureux et organisé, j'aime transformer un besoin métier en application concrète, robuste et agréable à utiliser.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card" data-reveal>
+        <div class="icon"><i class="fa-solid fa-code"></i></div>
+        <h3>Développement Web</h3>
+        <p>Conception d'applications web complètes en PHP (Laravel), HTML/CSS/JS et Python, avec une architecture MVC et un design responsive.</p>
+        <div class="card-tags"><span>Laravel</span><span>MVC</span><span>Responsive</span></div>
+      </div>
+      <div class="card" data-reveal data-reveal-delay="1">
+        <div class="icon"><i class="fa-solid fa-database"></i></div>
+        <h3>Bases de données</h3>
+        <p>Modélisation UML, conception de schémas relationnels et implémentation en MySQL. CRUD, requêtes optimisées et phpMyAdmin.</p>
+        <div class="card-tags"><span>MySQL</span><span>UML</span><span>phpMyAdmin</span></div>
+      </div>
+      <div class="card" data-reveal data-reveal-delay="2">
+        <div class="icon"><i class="fa-solid fa-people-group"></i></div>
+        <h3>Méthodologie Agile</h3>
+        <p>Travail en équipe avec Scrum, gestion de version Git/GitHub et organisation rigoureuse des tâches et livrables.</p>
+        <div class="card-tags"><span>Scrum</span><span>Git</span><span>Teamwork</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOCS DE COMPÉTENCES -->
+<section class="section" style="background:var(--bg-soft)" id="blocs">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Blocs de compétences</span>
+      <h2>Trois <span class="gradient-text">blocs</span>, une vision complète</h2>
+      <p>Chaque bloc regroupe les compétences, projets et documents associés à un axe de la formation SNO.</p>
+    </div>
+    <div class="grid-3">
+      <a href="pages/bloc1.html" class="bloc-card" data-reveal>
+        <div class="bloc-num">01</div>
+        <h3 style="margin-top:1rem">Conception & Développement</h3>
+        <p style="color:var(--text-muted);margin-top:0.5rem">
+          Analyse des besoins, modélisation et développement d'applications web back-end et front-end avec PHP/Laravel.
+        </p>
+        <span class="card-link" style="margin-top:1.2rem">Découvrir <i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+      <a href="pages/bloc2.html" class="bloc-card" data-reveal data-reveal-delay="1">
+        <div class="bloc-num">02</div>
+        <h3 style="margin-top:1rem">Bases de données & Data</h3>
+        <p style="color:var(--text-muted);margin-top:0.5rem">
+          Conception de bases relationnelles, modélisation UML, gestion GLPI et exploitation des données.
+        </p>
+        <span class="card-link" style="margin-top:1.2rem">Découvrir <i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+      <a href="pages/bloc3.html" class="bloc-card" data-reveal data-reveal-delay="2">
+        <div class="bloc-num">03</div>
+        <h3 style="margin-top:1rem">Services numériques aux organisations</h3>
+        <p style="color:var(--text-muted);margin-top:0.5rem">
+          Maintenance, accompagnement des usagers et déploiement de solutions numériques adaptées.
+        </p>
+        <span class="card-link" style="margin-top:1.2rem">Découvrir <i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- COMPÉTENCES -->
+<section class="section" id="skills">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Compétences techniques</span>
+      <h2>Un socle <span class="gradient-text">solide</span> et évolutif</h2>
+    </div>
+    <div class="grid-2">
+      <div class="card" data-reveal>
+        <h3 style="margin-bottom:1.5rem">Développement</h3>
+        <div class="skill-list">
+          <div class="skill-item">
+            <div class="row"><span>PHP / Laravel</span><span>85%</span></div>
+            <div class="skill-bar"><div class="fill" data-value="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="row"><span>HTML / CSS</span><span>90%</span></div>
+            <div class="skill-bar"><div class="fill" data-value="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="row"><span>JavaScript</span><span>75%</span></div>
+            <div class="skill-bar"><div class="fill" data-value="75"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="row"><span>Python</span><span>65%</span></div>
+            <div class="skill-bar"><div class="fill" data-value="65"></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="card" data-reveal data-reveal-delay="1">
+        <h3 style="margin-bottom:1.5rem">Données & outils</h3>
+        <div class="skill-list">
+          <div class="skill-item">
+            <div class="row"><span>MySQL / SQL</span><span>80%</span></div>
+            <div class="skill-bar"><div class="fill" data-value="80"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="row"><span>Modélisation UML</span><span>75%</span></div>
+            <div class="skill-bar"><div class="fill" data-value="75"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="row"><span>Git / GitHub</span><span>85%</span></div>
+            <div class="skill-bar"><div class="fill" data-value="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="row"><span>Méthode Agile / Scrum</span><span>70%</span></div>
+            <div class="skill-bar"><div class="fill" data-value="70"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STAGES PREVIEW -->
+<section class="section" style="background:var(--bg-soft)" id="stages-preview">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Expériences</span>
+      <h2>Mes <span class="gradient-text">stages</span> en entreprise</h2>
+      <p>Trois immersions professionnelles qui ont nourri mes compétences techniques et humaines.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card" data-reveal>
+        <div class="icon"><i class="fa-solid fa-building"></i></div>
+        <h3>AVH Connect</h3>
+        <p style="color:var(--text-muted);margin-top:0.4rem"><strong>Comité Valentin Haüy — Sarthe</strong><br>Mars – Avril 2026</p>
+        <p style="margin-top:0.8rem">Conception et développement d'une plateforme web de gestion associative complète (CRUD, BDD relationnelle, mise en ligne).</p>
+        <a href="pages/stages.html" class="card-link">Voir le rapport <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="card" data-reveal data-reveal-delay="1">
+        <div class="icon"><i class="fa-solid fa-headset"></i></div>
+        <h3>Support & accompagnement</h3>
+        <p style="color:var(--text-muted);margin-top:0.4rem"><strong>Comité Valentin Haüy — Sarthe</strong><br>Novembre – Décembre 2025</p>
+        <p style="margin-top:0.8rem">Maintenance informatique, accompagnement personnalisé des usagers déficients visuels et formations aux outils numériques.</p>
+        <a href="pages/stages.html" class="card-link">Voir le rapport <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="card" data-reveal data-reveal-delay="2">
+        <div class="icon"><i class="fa-solid fa-laptop-code"></i></div>
+        <h3>COSIT Bénin</h3>
+        <p style="color:var(--text-muted);margin-top:0.4rem"><strong>Cotonou, Bénin</strong><br>Février – Mai 2025</p>
+        <p style="margin-top:0.8rem">Développement d'une application web Laravel, conception SQL et travail collaboratif via Git/GitHub en équipe agile.</p>
+        <a href="pages/stages.html" class="card-link">Voir le rapport <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section" id="cta">
+  <div class="container">
+    <div class="card" data-reveal style="text-align:center;padding:3.5rem 2rem;background:linear-gradient(135deg, rgba(22,163,74,0.12), rgba(4,120,87,0.06));">
+      <h2>Envie d'en savoir plus sur mon parcours ?</h2>
+      <p style="color:var(--text-muted);max-width:600px;margin:1rem auto 2rem">
+        Téléchargez mon CV ou écrivez-moi directement : je serai ravi d'échanger sur vos projets et opportunités.
+      </p>
+      <div class="hero-cta" style="justify-content:center">
+        <a href="assets/docs/cv-harris-kossoko.pdf" download class="btn btn-primary">
+          <i class="fa-solid fa-download"></i> Télécharger le CV
+        </a>
+        <a href="pages/contact.html" class="btn btn-ghost">
+          <i class="fa-regular fa-paper-plane"></i> Me contacter
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="assets/js/partials.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

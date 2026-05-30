@@ -1,0 +1,8 @@
+    With wsTableau.Range("A" & ligne & ":E" & ligne)
+    .Font.Name = "Calibri"
+    .Font.Size = 10
+    .Font.Bold = False
+    .HorizontalAlignment = xlCenter
+    .VerticalAlignment = xlCenter
+    .Borders.LineStyle = xlContinuous
+End With
